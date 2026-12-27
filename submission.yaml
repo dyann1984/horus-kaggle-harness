@@ -1,0 +1,31 @@
+# HORUS — Physical-Engineering's Last Exam submission declaration
+# Rebuilt 2026-12-27 after the author's machine was formatted; source
+# material recovered from Kaggle (writeup draft, HERMES notebooks).
+name: HORUS AI — Intelligent Physical Engineering & Simulation
+author: Diana López Aguilar (Kaggle: anuryxsistem, GitHub: dyann1984)
+track: Agent Harness Development
+
+# Final-evaluation model, as required by the competition rules.
+# TODO(Diana): confirm the exact google-cloud/* model identifier before
+# submitting; do not submit with a placeholder.
+final_evaluation_model: google-cloud/gemini-2.5-pro  # TODO: confirm exact id
+
+# Development model disclosure (per organizer guidance, 2026-12-22):
+# development runs used a local open-weight model / author's own API key
+# with training and data sharing disabled. No Vertex AI credits were used.
+development_model: local open-weight model / own API key (training & data sharing disabled)
+# TODO(Diana): name the exact development model(s) used in HERMES runs.
+
+entry_points:
+  serve: serve.py        # JSON lines in -> JSON lines out
+  harness: harness.py    # plan -> calculate (sympy) -> verify units -> answer
+artifacts: artifacts/    # real local test logs and sample runs only
+requirements: requirements.txt
+
+honesty:
+  metrics: none claimed beyond artifacts/test_log.txt (8 local tests, all passing)
+  limitations: >
+    Deterministic core solves structured expressions with dimensional
+    verification; free-text translation to structured form is done by the
+    declared model upstream. Unsupported inputs return an explicit
+    limitation instead of an invented answer.
