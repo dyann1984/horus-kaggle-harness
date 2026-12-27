@@ -1,0 +1,9 @@
+PASS kinetic_energy: answer=9 J verified=True
+PASS force: answer=10 N verified=True
+PASS distance_km: answer=72 km verified=True
+PASS ohm: answer=20 V verified=True
+PASS mismatch_rejected: answer=None verified=False
+PASS incompatible_add: limitation=could not solve: adding incompatible dimensions [[0, 1, 0, 0, 0, 0, 0], [1, 0, -1, 0, 0, 0, 0]]
+PASS free_text_limitation
+PASS unit_parser
+ALL TESTS PASSED
